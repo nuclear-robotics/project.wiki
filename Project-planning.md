@@ -7,23 +7,24 @@ More landfills, we don't want landfills; stop people eating candy, we can't conv
 
 # research:
 
-solution: Our solution is we can iron the wax paper to lose some of the wax. and then we use a wet towel and wipe it.
+# solution:
+Our solution is we can iron the wax paper to lose some of the wax. and then we use a wet towel and wipe it.
 
-interview:We already had 2 interviews. One was at California Waste Solution. The second was at International Paper company recycling department. The third one was at ________.
+# interview: We already had 2 interviews. One was at California Waste Solution. The second was at International Paper company recycling department. The third one was at ________.
 
-implementation:
+# implementation:
 
-sources:
+# sources:
 
-project sharing:
+# Project Sharing:
 
-graphics & statistics:
+# Graphics & Statistics:
 
-team spirit: false 1. Why is it so difficult recycle candy wrappers? Candy wrappers are usually made up of different types of plastics instead of a single type. Water plastic bottles are made out of a single plastic grade PET which is easily processed.
+1. Why is it so difficult recycle candy wrappers? Candy wrappers are usually made up of different types of plastics instead of a single type. Water plastic bottles are made out of a single plastic grade PET which is easily processed.
 
  How do you deal with mixed paper?
 
-     Mixed office paper  (consisting of commingled white, color, magazines, newspapers)         can be sold to mills “as is” to make products like egg cartons, cake boxes, etc
+     Mixed office paper  (consisting of commingled white, color, magazines, newspapers)         can be sold to mills “as is to make products like egg cartons, cake boxes, etc
  Who uses your recycled paper?
 Paper mills who consume recycled paper are located domestically as well as overseas.
 
