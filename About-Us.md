@@ -4,6 +4,8 @@
 
 **Team Contact** Tai­Hung Liu
 
+**Coach** Bruce Wang
+
 ### Team members:
 Austin 
 
