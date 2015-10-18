@@ -1,13 +1,16 @@
-Team Number 17583
-Team Name Nuclear Robotics
-Team Contact Tai­Hung Liu
-Assigned To 11/22/2015 ­ Santa Clara HS
+**Team Number** 17583
 
-Team members:
+**Team Name** Nuclear Robotics
+
+**Team Contact** Tai­Hung Liu
+
+### Team members:
 Austin 
 Darian 
 Larry Wang
 Sunny Lou
+
+**Tournament:** 11/22/2015 ­ Santa Clara HS
 
 [back to home](https://github.com/nuclear-robotics/project/wiki)
 
