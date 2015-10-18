@@ -18,8 +18,7 @@ project sharing:
 
 graphics & statistics:
 
-team spirit: so-so
-
+team spirit: false
 1.      Why is it so difficult recycle candy wrappers?
 Candy wrappers are usually made up of different types of plastics instead of a single type.
             Water plastic bottles are made out of a single plastic grade PET which is easily processed.
