@@ -12,7 +12,9 @@ Our solution is we can iron the wax paper to lose some of the wax. and then we u
 
 # Interview: 
 We already had 2 interviews. The first was at California Waste Solution. The second was at International Paper company recycling department. The third one was at ________.
+
 1. [First Interview](https://github.com/nuclear-robotics/project/wiki/First-Interview)
+
 2. [Second Interview](https://github.com/nuclear-robotics/project/wiki/Second-Interview)
 
 # Implementation:
