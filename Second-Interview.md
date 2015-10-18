@@ -12,6 +12,7 @@ Not able to provide a number that measures the cost to recycle paper
 
 ### 5. How expensive is it to recycle candy wrappers? 
 Would not be able to provide a number that measures the cost to recycle, since candy wrappers are difficult to recycle.
+
 I wish to mention the following: As a result of current low oil prices, plastic markets in general have significantly declined in value.
 
 ### 6. You can de-ink paper. Why can't you de-wax paper?
