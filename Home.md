@@ -1,6 +1,6 @@
 Team number
 Nuclear Robotics
-problem analysis: Candy wrappers are difficult and expensive to recycle.
+problem analysis: Wax candy wrappers are difficult and expensive to recycle.
 
 existing solutions: more landfills, we don't want that, stop people eating candy, we can't convince everyone; use edible wrappers, 
 
@@ -10,6 +10,15 @@ solution: Our solution is we can iron the wax paper to lose some of the wax. and
  
 interview:We already had 2 interviews. One was at California Waste Solution. The second was at International Paper company recycling department. The third one was at ________.
 
+implementation:
+
+sources:
+
+project sharing:
+
+graphics & statistics:
+
+team spirit: so-so
 
 1.      Why is it so difficult recycle candy wrappers?
 Candy wrappers are usually made up of different types of plastics instead of a single type.
@@ -35,13 +44,3 @@ I wish to mention the following:
  
 6.      You can de-ink paper. Why can't you de-wax paper? 
 The wax does not dissolve in the water during the pulping process and therefore causes problems in the repulping process.
-
-implementation:
-
-sources:
-
-project sharing:
-
-graphics:
-
-team spirit: false
