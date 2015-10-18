@@ -6,8 +6,11 @@
 
 ### Team members:
 Austin 
+
 Darian 
+
 Larry Wang
+
 Sunny Lou
 
 **Tournament:** 11/22/2015 ­ Santa Clara HS
