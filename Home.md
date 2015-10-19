@@ -1,3 +1,5 @@
+Nuclear Robotics Team ![]http://www.firstlegoleague.org/sites/default/files/logo.png
+
 # **Nuclear Robotics**
 
 [About us](https://github.com/nuclear-robotics/project/wiki/About-us)
