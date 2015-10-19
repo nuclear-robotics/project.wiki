@@ -9,4 +9,3 @@ Nuclear Robotics Team are taking the FLL 2015 Trash Trek challenge to explore so
 
 [Project](https://github.com/nuclear-robotics/project/wiki/project)
 
-[random](clubpenguinplayerdsd.wix.com/comix)
