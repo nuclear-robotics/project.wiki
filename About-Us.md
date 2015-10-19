@@ -7,7 +7,7 @@
 **Coach** Bruce Wang
 
 ### Team members:
-Austin 
+Austin Tsai
 
 Darian Liu
 
