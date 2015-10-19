@@ -30,4 +30,4 @@ For more information, go **[here](https://github.com/nuclear-robotics/project/wi
 
 **Sunny Lou** and **Larry Wang** created this!
 
-Github names: **dsds1**, **TheHoboPenguin**, **su-qiaojuan,** respectively.
+Github names: **dsds1** and **TheHoboPenguin** respectively.
