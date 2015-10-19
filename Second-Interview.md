@@ -18,6 +18,4 @@ I wish to mention the following: As a result of current low oil prices, plastic 
 ### 6. You can de-ink paper. Why can't you de-wax paper?
 The wax does not dissolve in the water during the pulping process and therefore causes problems in the repulping process.
 
-Answers are by Dona
-
 [back to home](https://github.com/nuclear-robotics/project/wiki)
