@@ -27,6 +27,6 @@ Interviews, books, and the internet.
 
 [back to home](https://github.com/nuclear-robotics/project/wiki)
 
-[Mission](
+[Mission](https://github.com/nuclear-robotics/project/wiki/Mission)
 
 [About us](https://github.com/nuclear-robotics/project/wiki/About-Us)
