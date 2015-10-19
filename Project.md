@@ -26,3 +26,7 @@ Interviews, books, and the internet.
 # Graphics & Statistics:
 
 [back to home](https://github.com/nuclear-robotics/project/wiki)
+
+[Mission](
+
+[About us](
