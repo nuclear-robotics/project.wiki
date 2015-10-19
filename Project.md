@@ -16,7 +16,7 @@ We already had 2 interviews. The first was at California Waste Solution. The sec
 2. [Second Interview](https://github.com/nuclear-robotics/project/wiki/Second-Interview)
 
 # Implementation:
-We first experimented on removing the wax from the wax paper. We did this by ironing the paper had a hot temperature to melt the wax off. After that, we wiped it with a wet cloth. This is a correct solution. Most of the wax was melted so it would be a lot more easier to recycle it. Next, we found another solution by experimenting and putting the wax paper in the materials: **Boiled Water, Alcohol, and Vinegar.** The boiled water and vinegar worked. It got most of the wax off as well. Although the alcohol did not work, we got great results!
+We first experimented on removing the wax from the wax paper. We did this by **ironing** the paper at a hot temperature to melt the wax off. After that, we wiped it with a wet cloth. This is a correct solution. Most of the wax was melted so it would be a lot more easier to recycle it. Next, we found another solution by experimenting and putting the wax paper in the materials: **Boiled Water, Alcohol, and Vinegar.** The boiled water and vinegar worked. It got most of the wax off as well. Although the alcohol did not work, we got great results!
 
 # Sources:
 Interviews, Books, and the Internet. A good way to research information is to go to the Library and borrow books.
