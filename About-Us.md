@@ -25,3 +25,5 @@ Sunny Lou
 the challenge! :)
 
 For more information, go **[here](https://github.com/nuclear-robotics/project/wiki/project)**.
+
+Sunny Lou, Larry Wang, and Qiaojuan (Jane) Su created this!
