@@ -3,7 +3,7 @@
 Wax candy wrappers are difficult and expensive to recycle.
 
 # Existing solutions: 
-More landfills, we don't want landfills; stop people eating candy, we can't convince everyone; use edible wrappers,
+More landfills, we don't want landfills; stop people eating candy, we can't convince everyone. We should use edible wrappers.
 
 # Solution:
 Our solution is we can iron the wax paper to lose some of the wax. and then we use a wet towel and wipe it.
