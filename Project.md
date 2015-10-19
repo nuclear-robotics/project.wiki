@@ -29,4 +29,4 @@ Interviews, books, and the internet.
 
 [Mission](
 
-[About us](
+[About us](https://github.com/nuclear-robotics/project/wiki/About-Us)
