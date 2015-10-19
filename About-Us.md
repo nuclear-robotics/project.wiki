@@ -19,6 +19,8 @@ Sunny Lou
 
 [back to home](https://github.com/nuclear-robotics/project/wiki)
 
+[About the mission](
+
 [About our project](https://github.com/nuclear-robotics/project/wiki/project)
 
 **About our Team** We are 4 kids who have joined the 2015 FLL robotics league and we are working together to win
