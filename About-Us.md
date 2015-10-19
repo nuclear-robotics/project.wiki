@@ -23,3 +23,5 @@ Sunny Lou
 
 **About our Team** We are 4 kids who have joined the 2015 FLL robotics league and we are working together to win
 the challenge! :)
+
+**For more information, go **[here](https://github.com/nuclear-robotics/project/wiki/project)**.
