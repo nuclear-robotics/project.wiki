@@ -28,6 +28,6 @@ the challenge! :)
 
 For more information, go **[here](https://github.com/nuclear-robotics/project/wiki/project)**.
 
-**Sunny Lou**, **Larry Wang**, and **Qiaojuan (Jane) Su** created this!
+**Sunny Lou** and **Larry Wang** created this!
 
 Github names: **dsds1**, **TheHoboPenguin**, **su-qiaojuan,** respectively.
