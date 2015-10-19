@@ -1,4 +1,4 @@
-# Team 17583
+# Team #17583
 # Nuclear Robotics problem analysis: 
 Wax candy wrappers are difficult and expensive to recycle.
 
