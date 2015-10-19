@@ -1,6 +1,7 @@
 # **Nuclear Robotics**
 
 Nuclear Robotics Team are taking the FLL 2015 Trash Trek challenge to explore solutions that could improve world's trash handling. There is a robot challenge, and there is a project challenge. For more information, visit:
+[Fll](http://www.firstlegoleague.org/challenge/2015trashtrek)
 
 [About us](https://github.com/nuclear-robotics/project/wiki/About-us)
 
