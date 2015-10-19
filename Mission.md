@@ -13,4 +13,4 @@ The bar should be positioned about a little bit less than 360 degrees.
 
 [Project](
 
-[About us](
+[About us](https://github.com/nuclear-robotics/project/wiki/About-Us)
