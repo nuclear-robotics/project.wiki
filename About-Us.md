@@ -19,7 +19,7 @@ Sunny Lou
 
 [back to home](https://github.com/nuclear-robotics/project/wiki)
 
-[About the mission](
+[About the mission](https://github.com/nuclear-robotics/project/wiki/Mission)
 
 [About our project](https://github.com/nuclear-robotics/project/wiki/project)
 
