@@ -2,7 +2,7 @@
 
 [First Lego League](http://www.firstlegoleague.org/challenge/2015trashtrek)
 
-#Launching Position for the Truck mission:
+#Launching Position Tips for the Truck mission:
 Right Wheel:on the bottom right corner of the lego square
 
 Left Wheel: On the right of the First "word"
