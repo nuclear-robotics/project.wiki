@@ -29,6 +29,4 @@ For more information, go **[here](https://github.com/nuclear-robotics/project/wi
 
 **Sunny** and **Larry** made this! :) **Darian** and **Austin** helped.
 
-#Darian
-
 Github names: **dsds1** and **TheHoboPenguin**.
