@@ -23,11 +23,12 @@ Sunny Lou
 
 [About our project](https://github.com/nuclear-robotics/project/wiki/project)
 
-**About our Team** We are 4 kids who have joined the 2015 FLL robotics league and we are working together to win
-the challenge! :-)
+**About our Team** We are four kids who have joined the 2015 FLL robotics league and we are working together to compete  
 
 For more information, go **[here](https://github.com/nuclear-robotics/project/wiki/project)**.
 
-**Sunny** and **Larry** made this! :-)
+**Sunny** and **Larry** made this! :) **Darian** and **Austin** helped.
+
+#Darian
 
 Github names: **dsds1** and **TheHoboPenguin**.
