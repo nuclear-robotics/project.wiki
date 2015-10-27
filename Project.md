@@ -31,4 +31,4 @@ Interviews, Books, and the Internet. A good way to research information is to go
 
 [About us](https://github.com/nuclear-robotics/project/wiki/About-Us)
 
-[Fll](http://www.firstlegoleague.org/challenge/2015trashtrek)
+[FLL](http://www.firstlegoleague.org/challenge/2015trashtrek)
