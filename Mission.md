@@ -14,8 +14,8 @@ Right wheel:on top of yellow lego mark
 
 Bar: is set 60 degrees up.
 
-[Go back Home](https://github.com/nuclear-robotics/project/wiki)
+Go back [**home**](https://github.com/nuclear-robotics/project/wiki)
 
-[Project](https://github.com/nuclear-robotics/project/wiki/Project)
+[**Project**](https://github.com/nuclear-robotics/project/wiki/Project)
 
-[About us](https://github.com/nuclear-robotics/project/wiki/About-Us)
+[**About Us**](https://github.com/nuclear-robotics/project/wiki/About-Us)
