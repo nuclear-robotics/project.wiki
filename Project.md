@@ -33,7 +33,7 @@ Interviews, Books, and the Internet. A good way to research information is to go
 
 [FLL](http://www.firstlegoleague.org/challenge/2015trashtrek)
 
-These are pictures of us having a project meeting:
+**Here we are finding solutions to our problem through experimentation:**
 
 ![](https://lh3.googleusercontent.com/yKo_W4XWYdBGtBqxPuSw6yJnYemX17utvdAvMCD5Gn0=w270-h202-p-no)
 ![](https://lh3.googleusercontent.com/4-FQLPlmsPm_a32hvRjLqq4_lpRRcYFiOcB3YOjfZzQ=w270-h202-p-no)
