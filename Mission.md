@@ -1,6 +1,6 @@
 ![](http://www.firstlegoleague.org/sites/default/files/Challenge/TRASH-TREK/TrashTrek_FNL.jpg)
 
-[First Lego League](http://www.firstlegoleague.org/challenge/2015trashtrek)
+[**First Lego League**](http://www.firstlegoleague.org/challenge/2015trashtrek)
 
 #Launching Position Tips for the Truck mission:
 Right Wheel:on the bottom right corner of the lego square
