@@ -1,4 +1,4 @@
-Back to [**Home**](https://github.com/nuclear-robotics/project/wiki)
+Back to [**home**](https://github.com/nuclear-robotics/project/wiki)
 
 [**About**](https://github.com/nuclear-robotics/project/about-us) us
 
