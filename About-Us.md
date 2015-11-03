@@ -17,9 +17,9 @@ Sunny Lou
 
 **Tournament:** 11/22/2015 ­ Santa Clara HS
 
-back to [**home**](https://github.com/nuclear-robotics/project/wiki)
+Back to [**home**](https://github.com/nuclear-robotics/project/wiki)
 
-About the [**Mission**](https://github.com/nuclear-robotics/project/wiki/Mission)
+About the [**mission**](https://github.com/nuclear-robotics/project/wiki/Mission)
 
 About our [**project**](https://github.com/nuclear-robotics/project/wiki/project)
 
