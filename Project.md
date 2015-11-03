@@ -33,10 +33,12 @@ Interviews, Books, and the Internet. A good way to research information is to go
 
 [FLL](http://www.firstlegoleague.org/challenge/2015trashtrek)
 
+These are pictures of us having a project meeting:
+
 ![](https://lh3.googleusercontent.com/yKo_W4XWYdBGtBqxPuSw6yJnYemX17utvdAvMCD5Gn0=w270-h202-p-no)
 ![](https://lh3.googleusercontent.com/4-FQLPlmsPm_a32hvRjLqq4_lpRRcYFiOcB3YOjfZzQ=w270-h202-p-no)
-![]()
-![]()
-![]()
-![]()
-![]()
+![](https://lh3.googleusercontent.com/KcsQAl2hXHeBHpRlA1kbmEYYUdjNUy5EXiwqiSrbIIA=w270-h202-p-no)
+![](https://lh3.googleusercontent.com/p-qSdhRjP8TydYxFxtLYtuRNYXFdje9PdKYUdKk4pto=w270-h202-p-no)
+![](https://lh3.googleusercontent.com/beiViuOPKje9vffKU9g9lDsYec-L2k7MdvmuiI7HWOc=w270-h202-p-no)
+![](https://lh3.googleusercontent.com/g0bnQ_YlUtAPmX_ROt2Qau669N7e2W9mgmXr6qrqD48=w276-h207-p-no)
+![](https://lh3.googleusercontent.com/aHjulbmrKN6-e17KyEBwoRfPRj-0hJqpXVr8w_LWGeE=w276-h207-p-no)
