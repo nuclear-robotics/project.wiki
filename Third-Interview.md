@@ -1,1 +1,1 @@
-_spaceholder for third interview_
+When we went to Rocket Fizz Soda Pop and Candy shop, an employee named Hannah taught us about candy wrappers. We also bought a ton of candy. 
