@@ -9,7 +9,8 @@ More landfills, we don't want landfills; stop people eating candy, we can't conv
 Our solution is we can iron the wax paper to lose some of the wax. and then we use a wet towel and wipe it.
 
 # Interview: 
-We already had 3 interviews. The first was at **California Waste Solution**. The second was at **International Paper** company recycling department. The third one was at **Rocket Fizz** (Soda Pop and Candy Shop).
+We already had 3 interviews. The first was at **California Waste Solution**. The second was at **International Paper** company recycling department. The third one was at **Rocket Fizz** (Soda Pop and Candy Shop). Some questions we asked were: “Why are candy wrappers so hard to recycle?” “How much money does it take to recycle candy wrappers?” “How do you deal with mixed paper?” And “You can de-ink paper. Why can’t you de-wax paper?”
+	At first, we thought we could do candy wrappers because candy wrappers weren’t recyclable. Then we went to California Waste Solutions to learn about the process trash goes through. After that, we had an interview with the International Paper, which made us want to go to a candy shop. Rocket Fizz Soda Pop and Candy Shop told us about candy.
 
 1. [First Interview](https://github.com/nuclear-robotics/project/wiki/First-Interview)
 
