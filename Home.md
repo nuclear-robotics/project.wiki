@@ -10,3 +10,5 @@ The **Nuclear Robotics** Team are taking the **FLL 2015 Trash Trek Challenge** t
 [**Project**](https://github.com/nuclear-robotics/project/wiki/Project)
 
 [**Resources**](https://github.com/nuclear-robotics/project/wiki/Resources)
+
+[**Project Assignment**](https://github.com/nuclear-robotics/project/wiki/Project-Assignment)
