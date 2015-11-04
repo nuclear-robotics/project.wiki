@@ -12,9 +12,11 @@ Our solution is we can iron the wax paper to lose some of the wax. and then we u
 We already had 3 interviews. The first was at **California Waste Solution**. The second was at **International Paper** company recycling department. The third one was at **Rocket Fizz** (Soda Pop and Candy Shop). Some questions we asked were: “Why are candy wrappers so hard to recycle?” “How much money does it take to recycle candy wrappers?” “How do you deal with mixed paper?” And “You can de-ink paper. Why can’t you de-wax paper?”
 	At first, we thought we could do candy wrappers because candy wrappers weren’t recyclable. Then we went to California Waste Solutions to learn about the process trash goes through. After that, we had an interview with the International Paper, which made us want to go to a candy shop. Rocket Fizz Soda Pop and Candy Shop told us about candy.
 
-1. [First Interview](https://github.com/nuclear-robotics/project/wiki/First-Interview)
+1. [**First Interview**](https://github.com/nuclear-robotics/project/wiki/First-Interview)
 
-2. [Second Interview](https://github.com/nuclear-robotics/project/wiki/Second-Interview)
+2. [**Second Interview**](https://github.com/nuclear-robotics/project/wiki/Second-Interview)
+
+3. [**Third Interview**]()
 
 # Implementation:
 We first experimented on removing the wax from the wax paper. We did this by **ironing** the paper at a hot temperature to melt the wax off. After that, we wiped it with a wet cloth. This is a correct solution. Most of the wax was melted so it would be a lot more easier to recycle it. Next, we found another solution by experimenting and putting the wax paper in the materials: **Boiled Water**, **Alcohol**, and **Vinegar.** The boiled water and vinegar worked. It got most of the wax off as well. Although the alcohol did not work, we got great results!
