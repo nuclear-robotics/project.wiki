@@ -9,7 +9,7 @@ More landfills, we don't want landfills; stop people eating candy, we can't conv
 Our solution is we can iron the wax paper to lose some of the wax. and then we use a wet towel and wipe it.
 
 # Interview: 
-We already had 2 interviews. The first was at California Waste Solution. The second was at International Paper company recycling department. The third one was at ________.
+We already had 2 interviews. The first was at **California Waste Solution**. The second was at **International Paper** company recycling department. The third one was at **Rocket Fizz Soda Pop and Candy Shop**.
 
 1. [First Interview](https://github.com/nuclear-robotics/project/wiki/First-Interview)
 
