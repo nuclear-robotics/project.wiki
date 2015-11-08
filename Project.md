@@ -1,6 +1,6 @@
 # Team #17583
 # Nuclear Robotics problem analysis: 
-Wax candy wrappers are difficult and expensive to recycle. We are trying to make a solution that doesn't involve the wax paper end up in landfills.
+Wax candy wrappers are difficult and expensive to recycle. We are trying to invent a solution that doesn't involve the wax paper end up in landfills.
 
 # Existing solutions: 
 More landfills, we don't want landfills; stop people eating candy, we can't convince everyone. We should use edible wrappers.
