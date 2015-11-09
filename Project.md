@@ -1,7 +1,7 @@
 # Nuclear Robotics problem analysis: 
-Every year, many types of candy wrappers are tossed in the garbage can. Wax candy wrappers cannot be recycled due to the fact that they are covered in a wax coating that is not easy to recycle, such as Starburst wrappers. We are searching for a solution to recycle them instead of tossing them in landfills.
+Every year, many types of candy wrappers are tossed in the garbage can. Wax candy wrappers cannot be recycled due to the fact that they are covered in a wax coating that is not easy to recycle, such as Starburst wrappers. We are searching for a solution to recycle them instead of tossing them in landfills. They are a problem because about 1/5 of candy wrappers are wax candy wrappers.
 ![](http://smhttp.43614.nexcesscdn.net/8018761/earth911/wp-content/uploads/2009/05/2660496704_7d87df83bf_z.jpg)
-A way the community recycles wax wrappers is making them into
+A way the community recycles wax wrappers is making them into art such as [**this**](http://fluffyland.com/blog/index.php/starburst-wrapper-bracelet-tutorial/).
 ![](http://smhttp.43614.nexcesscdn.net/8018761/earth911/wp-content/uploads/2009/05/4501842120_07da82c7be_z-600x401.jpg)
 # Existing solutions: 
 More landfills, we don't want landfills; stop people eating candy, we can't convince everyone. We should use edible wrappers.
@@ -38,9 +38,6 @@ We first experimented on removing the wax from the wax paper. We did this by **i
 ![](https://lh3.googleusercontent.com/beiViuOPKje9vffKU9g9lDsYec-L2k7MdvmuiI7HWOc=w270-h202-p-no)
 ![](https://lh3.googleusercontent.com/g0bnQ_YlUtAPmX_ROt2Qau669N7e2W9mgmXr6qrqD48=w276-h207-p-no)
 ![](https://lh3.googleusercontent.com/aHjulbmrKN6-e17KyEBwoRfPRj-0hJqpXVr8w_LWGeE=w276-h207-p-no)
-
-These are the statistics of candy wrappers we collected on Halloween:
-![](https://mail.google.com/mail/u/0/?ui=2&ik=92f6517bc9&view=fimg&th=150d4dd4f0b0cf4f&attid=0.1&disp=inline&safe=1&attbid=ANGjdJ8kxe56XSNLb5j7S3owKKryOBU5zNmSue9oug1BxUv5v5H5EDz9n9slVRBzQVtAtuGoqgW0u6JrgXHLqbdosI7uL0Ou7j438vDSKy2Ku4COA2aILJW_blhvPlA&ats=1447043117148&rm=150d4dd4f0b0cf4f&zw&sz=w1896-h827)
 
 Back to [**home**](https://github.com/nuclear-robotics/project/wiki)
 
