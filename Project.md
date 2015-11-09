@@ -39,6 +39,9 @@ We first experimented on removing the wax from the wax paper. We did this by **i
 ![](https://lh3.googleusercontent.com/g0bnQ_YlUtAPmX_ROt2Qau669N7e2W9mgmXr6qrqD48=w276-h207-p-no)
 ![](https://lh3.googleusercontent.com/aHjulbmrKN6-e17KyEBwoRfPRj-0hJqpXVr8w_LWGeE=w276-h207-p-no)
 
+These are the statistics of candy wrappers we collected on Halloween:
+![](https://mail.google.com/mail/u/0/?ui=2&ik=92f6517bc9&view=fimg&th=150d4dd4f0b0cf4f&attid=0.1&disp=inline&safe=1&attbid=ANGjdJ8kxe56XSNLb5j7S3owKKryOBU5zNmSue9oug1BxUv5v5H5EDz9n9slVRBzQVtAtuGoqgW0u6JrgXHLqbdosI7uL0Ou7j438vDSKy2Ku4COA2aILJW_blhvPlA&ats=1447043117148&rm=150d4dd4f0b0cf4f&zw&sz=w1896-h827)
+
 Back to [**home**](https://github.com/nuclear-robotics/project/wiki)
 
 [**Mission**](https://github.com/nuclear-robotics/project/wiki/Mission)
