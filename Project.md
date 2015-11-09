@@ -1,6 +1,7 @@
 # Nuclear Robotics problem analysis: 
 Wax candy wrappers are difficult and expensive to recycle. We are trying to invent a solution that doesn't involve the wax paper ending up in landfills.
 ![](http://smhttp.43614.nexcesscdn.net/8018761/earth911/wp-content/uploads/2009/05/2660496704_7d87df83bf_z.jpg)
+![](http://smhttp.43614.nexcesscdn.net/8018761/earth911/wp-content/uploads/2009/05/4501842120_07da82c7be_z-600x401.jpg)
 # Existing solutions: 
 More landfills, we don't want landfills; stop people eating candy, we can't convince everyone. We should use edible wrappers.
 
@@ -44,4 +45,3 @@ Back to [**home**](https://github.com/nuclear-robotics/project/wiki)
 [**About us**](https://github.com/nuclear-robotics/project/wiki/About-Us)
 
 [**FLL**](http://www.firstlegoleague.org/challenge/2015trashtrek)
-
