@@ -71,6 +71,8 @@ Laminated foil candy wrapper and method of preparing US Patent 3865664 ,  Feb 11
 
 # Project Sharing:
 
+This website was created for the purpose of project sharing
+
 # Graphics & Statistics:
 
 **Here we are finding solutions to our problem through experimentation:**
