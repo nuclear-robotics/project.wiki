@@ -3,6 +3,7 @@ Every year, many types of candy wrappers are tossed in the garbage can, such as 
 ![](http://smhttp.43614.nexcesscdn.net/8018761/earth911/wp-content/uploads/2009/05/2660496704_7d87df83bf_z.jpg)
 A way the community recycles wax wrappers is making them into art such as [**this**](http://fluffyland.com/blog/index.php/starburst-wrapper-bracelet-tutorial/).
 ![](http://smhttp.43614.nexcesscdn.net/8018761/earth911/wp-content/uploads/2009/05/4501842120_07da82c7be_z-600x401.jpg)
+These are our statistics of our Halloween candy wrappers
 # Existing solutions: 
 
 -Making a collection of candy wrappers instead of recycling
