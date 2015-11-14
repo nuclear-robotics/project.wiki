@@ -31,7 +31,7 @@ bucket
 
 -on one side of the middle part there is a tube which is a vacuum so  the paper will be sucked into a box where you can take out and recycle
 
-
+![](https://lh6.googleusercontent.com/-rltdnI98NH0/Vkezp8I2KDI/AAAAAAAAA7E/QCI59cUgZyQ/w248-h402-no/Thor%2527s%2BMighty%2BPaper%2BMelter%2B%2528front%2529.png) ![](https://lh6.googleusercontent.com/-WRXuraQx1Qs/Vkezinsb19I/AAAAAAAAA7E/gExNWh5TvMQ/w358-h406-no/Thor%2527s%2BMighty%2BPaper%2BMelter%2B%2528back%2529.png)
 # Interview: 
 The first was at California Waste Solution. We learned about the process recyclables go through.
 The second was at International Paper company recycling department. We asked them about paper and learned about the price of recycling different types of paper.
