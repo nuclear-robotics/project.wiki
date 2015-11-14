@@ -5,15 +5,32 @@ A way the community recycles wax wrappers is making them into art such as [**thi
 ![](http://smhttp.43614.nexcesscdn.net/8018761/earth911/wp-content/uploads/2009/05/4501842120_07da82c7be_z-600x401.jpg)
 # Existing solutions: 
 
-Making a collection of candy wrappers instead of recycling
-Some people have stopped eating candy (no candy wrappers will need to be recycled and we do not need to go to the dentist for cavities as often!)
-Instead of using wax wrappers, we are using edible rice wrappers.
-People are using candy wrappers to decorate things such as clothing, bags, handbags, jars, labels, etc.
-Candy Wrappers contain Pet Plastic which can be used for water and soft drinks. The material can be broken down into different, more useful materials.
-Humans are using candy wrappers to create things like clothing.
+-Making a collection of candy wrappers instead of recycling
+
+-Some people have stopped eating candy (no candy wrappers will need to be recycled and we do not need to go to the dentist for cavities as often!)
+
+-Instead of using wax wrappers, we are using edible rice wrappers.
+
+-People are using candy wrappers to decorate things such as clothing, bags, handbags, jars, labels, etc.
+
+-Candy Wrappers contain Pet Plastic which can be used for water and soft drinks. The material can be broken down into different, more useful materials.
+
+-Humans are using candy wrappers to create things like clothing.
 
 # Solution:
-Our solution is we can iron the wax paper to lose some of the wax, and then we use a wet towel and wipe it.
+-Our machine has a top where you put the candy wrappers
+
+-At the bottom of the top part there is a hole where the candy wrapper goes into to de-wax
+
+-You plug the machine and turn it on
+
+-the middle part will heat up to about 125 degrees for 90 seconds
+
+-on the bottom of the bottom of the middle part there is holes so when the paraffin wax melts it will go into a 
+bucket
+
+-on one side of the middle part there is a tube which is a vacuum so  the paper will be sucked into a box where you can take out and recycle
+
 
 # Interview: 
 The first was at California Waste Solution. We learned about the process recyclables go through.
@@ -27,7 +44,7 @@ The third one was at Rocket Fizz Soda Pop and Candy Shop. We learned about candy
 3. [**Third Interview**](https://github.com/nuclear-robotics/project/wiki/Third-Interview)
 
 # Implementation:
-We first experimented on removing the wax from the wax paper. We did this by **ironing** the paper at a hot temperature to melt the wax off. After that, we wiped it with a wet cloth. This is a correct solution. Most of the wax was melted so it would be a lot more easier to recycle it. Next, we found another solution by experimenting and putting the wax paper in the materials: **Boiled Water**, **Alcohol**, and **Vinegar.** The boiled water and vinegar worked. It got most of the wax off as well. Although the alcohol did not work, we got great results!
+The invention is “Thor’s Mighty Paper Shooter”. The heating strainer chamber is called “Thor’s Mighty Wax Melter”. The bucket is called “Thor’s Mighty Wax Bucket of Positivity” The top transport tUbe called “Thor’s Mighty Transport Tube of AwesomenesS” They think it will cost $69.99. shipping and handling is $6.99.
 
 # Sources:
 **Interviews**, **Books**, and the **Internet**. A good way to research information is to go to the Library and borrow **books**.
