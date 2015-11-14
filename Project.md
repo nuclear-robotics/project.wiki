@@ -32,6 +32,16 @@ We first experimented on removing the wax from the wax paper. We did this by **i
 # Sources:
 **Interviews**, **Books**, and the **Internet**. A good way to research information is to go to the Library and borrow **books**.
 
+# References
+California Waste Solutions at 1005 Timothy Dr, San Jose, CA 95133 with Alex and 
+International Paper at 42305 Albrae St, Fremont, CA 94538 with Donna
+Rocket Fizz Soda Pop and Candy Shop at 220 E Campbell Ave, Campbell, CA 95008 with Hannah
+http://www.firstlegoleague.org/challenge/2015trashtrek
+“Recycled Paper From Start to Finish” by Samuel G. Woods 
+“Engineering an Awesome Recycling Center with Max Axiom Super Scientist” by Nikole Brooks Bethea.
+https://en.wikipedia.org/wiki/Paraffin_wax
+Laminated foil candy wrapper and method of preparing US Patent 3865664 ,  Feb 11, 1975
+
 # Project Sharing:
 
 # Graphics & Statistics:
