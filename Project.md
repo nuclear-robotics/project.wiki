@@ -4,7 +4,13 @@ Every year, many types of candy wrappers are tossed in the garbage can, such as 
 A way the community recycles wax wrappers is making them into art such as [**this**](http://fluffyland.com/blog/index.php/starburst-wrapper-bracelet-tutorial/).
 ![](http://smhttp.43614.nexcesscdn.net/8018761/earth911/wp-content/uploads/2009/05/4501842120_07da82c7be_z-600x401.jpg)
 # Existing solutions: 
-One solution is more landfills, but we don't want landfills. Another solution is stopping people eat candy. How can we convince everyone? One last solution is to use edible wrappers. That is our alternative solution if our current one is too expensive.
+
+Making a collection of candy wrappers instead of recycling
+Some people have stopped eating candy (no candy wrappers will need to be recycled and we do not need to go to the dentist for cavities as often!)
+Instead of using wax wrappers, we are using edible rice wrappers.
+People are using candy wrappers to decorate things such as clothing, bags, handbags, jars, labels, etc.
+Candy Wrappers contain Pet Plastic which can be used for water and soft drinks. The material can be broken down into different, more useful materials.
+Humans are using candy wrappers to create things like clothing.
 
 # Solution:
 Our solution is we can iron the wax paper to lose some of the wax, and then we use a wet towel and wipe it.
