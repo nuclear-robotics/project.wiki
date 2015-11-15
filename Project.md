@@ -51,6 +51,9 @@ The third one was at Rocket Fizz Soda Pop and Candy Shop. We learned about candy
 
 3. [**Third Interview**](https://github.com/nuclear-robotics/project/wiki/Third-Interview)
 
+![](https://lh3.googleusercontent.com/KgGVR8PumngugsPjeiKEWNATPQl0BtMT5OHmjTYb0A=w155-h207-p-no)
+![](https://lh3.googleusercontent.com/ZU7ujrJ4uHKCIkUO5nJTsIhDiFXpUgmpk9elbCgcAw=w276-h207-p-no)
+![](https://lh3.googleusercontent.com/kSvCLiruPjAEDh8MJga7tZO-DKwbmZdaG0D8ZteIrg=w276-h207-p-no)
 # Implementation:
 The invention is “Thor’s Mighty Paper Shooter”. The heating strainer chamber is called “Thor’s Mighty Wax Melter”. The bucket is called “Thor’s Mighty Wax Bucket of Positivity” The top transport tUbe called “Thor’s Mighty Transport Tube of AwesomenesS” They think it will cost $69.99. shipping and handling is $6.99.
 
