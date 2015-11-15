@@ -20,6 +20,6 @@ The wax does not dissolve in the water during the pulping process and therefore 
 
 Back to [**home**](https://github.com/nuclear-robotics/project/wiki)
 
-Back to [**project**](https://github.com/nuclear-robotics/project/project)
+Back to [**project**](https://github.com/nuclear-robotics/project/wiki/project)
 
 Answers and Solutions from **Donna**, an expert on recycling.
