@@ -1,4 +1,7 @@
-# Nuclear Robotics problem analysis: 
+
+![](https://plus.google.com/u/0/115879555748373233266/posts/7ysjwbSpE9d?pid=6217168100231748194&oid=115879555748373233266)
+![](https://plus.google.com/u/0/115879555748373233266/posts/7ysjwbSpE9d?pid=6217168250929213698&oid=115879555748373233266)
+![](https://plus.google.com/u/0/115879555748373233266/posts/7ysjwbSpE9d?pid=6217168172897643058&oid=115879555748373233266)# Nuclear Robotics problem analysis: 
 Every year, many types of candy wrappers are tossed in the garbage can, such as wax paper, plastic, and paper wrappers. Wax candy wrappers cannot be recycled due to the fact that they are covered in a wax coating that is not easy to recycle, such as Starburst wrappers. We are searching for a solution to recycle them instead of tossing them in landfills. They are a problem because about 20% of all candy wrappers are wax candy wrappers. The wax wrapper cannot be recycled since they are two materials melted together, and two materials together cannot be recycled.
 ![](http://smhttp.43614.nexcesscdn.net/8018761/earth911/wp-content/uploads/2009/05/2660496704_7d87df83bf_z.jpg)
 A way the community recycles wax wrappers is making them into art such as [**this**](http://fluffyland.com/blog/index.php/starburst-wrapper-bracelet-tutorial/).
