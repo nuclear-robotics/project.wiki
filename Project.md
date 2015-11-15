@@ -44,8 +44,8 @@ The third one was at Rocket Fizz Soda Pop and Candy Shop. We learned about candy
 1. [**First Interview**](https://github.com/nuclear-robotics/project/wiki/First-Interview)
 
 ![](https://lh3.googleusercontent.com/mWASEissq1KxquBuLkt6gVrUYe_pGSmtE3fxn1PW2g=w276-h207-p-no)
-![](https://lh5.googleusercontent.com/-MhdxUPxqzXA/VkfRlZF48QI/AAAAAAAAAGE/zWg9Ej6u1dM/w958-h719-no/Tsai_20150918_121415.JPG)
-![]()
+![](https://lh3.googleusercontent.com/v-YQwVb1ZMuVfqPM5IifaRLlnYu0oxO_fboF5NIyoQ=w276-h207-p-no)
+![](https://lh3.googleusercontent.com/dxLGs57wnIW_HuRdwOha5mvr5sISd7N_l-g06P8yJQ=w276-h207-p-no)
 
 2. [**Second Interview**](https://github.com/nuclear-robotics/project/wiki/Second-Interview)
 
