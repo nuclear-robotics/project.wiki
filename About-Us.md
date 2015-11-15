@@ -17,7 +17,7 @@ Sunny Lou
 
 **Tournament:** 11/22/2015 ­ Santa Clara HS
 
-**About our Team:** We are four kids who have joined the 2015 FLL robotics league and we are working together to compete  
+**About our Team:** We are four kids who have joined the 2015 FLL robotics league and we are working together to compete in the **fll** tournament and be **Positive**
 
 For more information, go **[here](https://github.com/nuclear-robotics/project/wiki/project)**.
 
