@@ -41,6 +41,9 @@ The second was at International Paper company recycling department. We asked the
 The third one was at Rocket Fizz Soda Pop and Candy Shop. We learned about candy wrappers there.
 
 1. [**First Interview**](https://github.com/nuclear-robotics/project/wiki/First-Interview)
+![](https://plus.google.com/u/0/115879555748373233266/posts/7ysjwbSpE9d?pid=6217168100231748194&oid=115879555748373233266)
+![](https://plus.google.com/u/0/115879555748373233266/posts/7ysjwbSpE9d?pid=6217168250929213698&oid=115879555748373233266)
+![](https://plus.google.com/u/0/115879555748373233266/posts/7ysjwbSpE9d?pid=6217168172897643058&oid=115879555748373233266)
 
 2. [**Second Interview**](https://github.com/nuclear-robotics/project/wiki/Second-Interview)
 
