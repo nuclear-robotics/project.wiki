@@ -41,15 +41,15 @@ The first was at California Waste Solution. We learned about the process recycla
 The second was at International Paper company recycling department. We asked them about paper and learned about the price of recycling different types of paper.
 The third one was at Rocket Fizz Soda Pop and Candy Shop. We learned about candy wrappers there.
 
-1. [**First Interview**](https://github.com/nuclear-robotics/project/wiki/First-Interview)
+[**First Interview**](https://github.com/nuclear-robotics/project/wiki/First-Interview)
 
 ![](https://lh3.googleusercontent.com/mWASEissq1KxquBuLkt6gVrUYe_pGSmtE3fxn1PW2g=w276-h207-p-no)
 ![](https://lh3.googleusercontent.com/v-YQwVb1ZMuVfqPM5IifaRLlnYu0oxO_fboF5NIyoQ=w276-h207-p-no)
 ![](https://lh3.googleusercontent.com/dxLGs57wnIW_HuRdwOha5mvr5sISd7N_l-g06P8yJQ=w276-h207-p-no)
 
-2. [**Second Interview**](https://github.com/nuclear-robotics/project/wiki/Second-Interview)
+[**Second Interview**](https://github.com/nuclear-robotics/project/wiki/Second-Interview)
 
-3. [**Third Interview**](https://github.com/nuclear-robotics/project/wiki/Third-Interview)
+[**Third Interview**](https://github.com/nuclear-robotics/project/wiki/Third-Interview)
 
 ![](https://lh3.googleusercontent.com/KgGVR8PumngugsPjeiKEWNATPQl0BtMT5OHmjTYb0A=w155-h207-p-no)
 ![](https://lh3.googleusercontent.com/ZU7ujrJ4uHKCIkUO5nJTsIhDiFXpUgmpk9elbCgcAw=w276-h207-p-no)
