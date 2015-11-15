@@ -95,6 +95,8 @@ https://en.wikipedia.org/wiki/Paraffin_wax
 
 Laminated foil candy wrapper and method of preparing US Patent 3865664 ,  Feb 11, 1975
 
+http://www.earth911.com/food/recycling-mysteries-candy-wrappers/
+
 # Project Sharing:
 
 This website was created for the purpose of project sharing
