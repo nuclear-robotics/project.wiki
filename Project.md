@@ -49,13 +49,30 @@ The third one was at Rocket Fizz Soda Pop and Candy Shop. We learned about candy
 
 [**Second Interview**](https://github.com/nuclear-robotics/project/wiki/Second-Interview)
 
+###Q&A
+
+###1.      Why is it so difficult recycle candy wrappers?
+Candy wrappers are usually made up of different types of plastics instead of a single type. Water plastic bottles are made out of a single plastic grade PET which is easily processed.
+###2.      How do you deal with mixed paper?
+ Mixed office paper  (consisting of commingled white, color, magazines, newspapers) can be sold to mills “as is” to make products like egg cartons, cake boxes, etc
+###3.      Who uses your recycled paper? 
+Paper mills who consume recycled paper are located domestically as well as overseas.
+###4.      How expensive is it to recycle 1 ton of paper? 
+Not able to provide a number that measures the cost to recycle paper
+###5.      How expensive is it to recycle candy wrappers? 
+Would not be able to provide a number that measures the cost to recycle, since candy wrappers are difficult to recycle.
+I wish to mention the following:
+As a result of current low oil prices, plastic markets in general have significantly declined in value.
+###6.      You can de-ink paper. Why can't you de-wax paper? 
+The wax does not dissolve in the water during the pulping process and therefore causes problems in the repulping process.
+
 [**Third Interview**](https://github.com/nuclear-robotics/project/wiki/Third-Interview)
 
 ![](https://lh3.googleusercontent.com/KgGVR8PumngugsPjeiKEWNATPQl0BtMT5OHmjTYb0A=w155-h207-p-no)
 ![](https://lh3.googleusercontent.com/ZU7ujrJ4uHKCIkUO5nJTsIhDiFXpUgmpk9elbCgcAw=w276-h207-p-no)
 ![](https://lh3.googleusercontent.com/kSvCLiruPjAEDh8MJga7tZO-DKwbmZdaG0D8ZteIrg=w276-h207-p-no)
 # Implementation:
-The invention is “Thor’s Mighty Paper Shooter”. The heating strainer chamber is called “Thor’s Mighty Wax Melter”. The bucket is called “Thor’s Mighty Wax Bucket of Positivity” The top transport tUbe called “Thor’s Mighty Transport Tube of AwesomenesS” They think it will cost $69.99. shipping and handling is $6.99.
+The invention is “Thor’s Mighty Paper Shooter”. The heating strainer chamber is called “Thor’s Mighty Wax Melter”. The bucket is called “Thor’s Mighty Wax Bucket of Positivity” The top transport tUbe called “Thor’s Mighty Transport Tube of Awesomeness” They think it will cost $69.99. shipping and handling is $6.99.
 
 # Sources:
 **Interviews**, **Books**, and the **Internet**. A good way to research information is to go to the Library and borrow **books**.
