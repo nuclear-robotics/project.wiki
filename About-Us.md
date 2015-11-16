@@ -7,13 +7,13 @@
 **Coach:** Bruce Wang
 
 ### Team members:
-Austin Tsai
+**Austin Tsai**
 
-Darian Liu
+**Darian Liu**
 
-Larry Wang
+**Larry Wang**
 
-Sunny Lou
+**Sunny Lou**
 
 **Tournament:** 11/22/2015 ­ Santa Clara HS
 
