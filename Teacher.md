@@ -11,22 +11,20 @@ Section #1: Write a word in the effect required.
 
 Section #2: Make up any title.
 
-3. medium
+1. medium
 
-4. large
+2. large
 
-5. small
+3. small
 
 Section #3: Insert links or picture, according to what is asked for.
 
-6. A picture of a cat
+1. A picture of a cat
 
-7. A picture of graze (in a prepared tab)
+2. A picture of graze (in a prepared tab)
 
-8. A link to the Deviant Art patio ;-)
+3. A link to the Deviant Art patio ;-)
 
-9. A link to Gmail saying "mail"
+4. A link to Gmail saying "mail"
 
-Section #4: Write a paragraph with a bunch of crazy effects, such as bold, title, etc. (titles have to start at the beginning of a line).
-
-10. Write a paragraph according to above instructions on the topic of gaming
+Section #4: Write a paragraph with a bunch of crazy effects, such as bold, title, etc. (titles have to start at the beginning of a line) on the topic of gaming.
